@@ -1,0 +1,4 @@
+control,ball_only_correct,control_only_correct,mcnemar_exact
+ce,529,499,0.3657453267898385
+supcon,648,492,4.276197831663142e-06
+stop,539,472,0.037867615512736055
